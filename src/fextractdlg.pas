@@ -212,6 +212,10 @@ procedure TfrmExtractDlg.FormCreate(Sender: TObject);
 begin
   InitPropStorage(Self);
   cbOverwrite.Checked := gExtractOverwrite;
+  // Patched build: default to unpacking each archive into its own subdir.
+  // Set State (not Checked) so the three-state box starts fully checked
+  // (cbChecked), not grayed/smart (cbGrayed), on every dialog open.
+  cbInSeparateFolder.State := cbChecked;
 end;
 
 procedure TfrmExtractDlg.cbExtractPathChange(Sender: TObject);
