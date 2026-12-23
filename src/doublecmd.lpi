@@ -10,7 +10,7 @@
       </Flags>
       <SessionStorage Value="InProjectDir"/>
       <AutoCreateForms Value="False"/>
-      <Title Value="Double Commander"/>
+      <Title Value="JCommander"/>
       <Scaled Value="True"/>
       <ResourceType Value="res"/>
       <XPManifest>
@@ -37,7 +37,7 @@
       <MajorVersionNr Value="1"/>
       <MinorVersionNr Value="3"/>
       <Attributes pvaPreRelease="True" pvaPrivateBuild="True"/>
-      <StringTable FileDescription="Double Commander" InternalName="DOUBLECMD" LegalCopyright="Copyright (C) 2006-2026 Alexander Koblov" ProductName="Double Commander"/>
+      <StringTable FileDescription="JCommander" InternalName="JCOMMANDER" LegalCopyright="Copyright (C) 2006-2026 Alexander Koblov" ProductName="JCommander"/>
     </VersionInfo>
     <BuildModes>
       <Item Name="Debug" Default="True"/>
