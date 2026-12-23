@@ -210,7 +210,7 @@ begin
   case Mode of
   PK_VOL_ASK:
     begin
-      if not ShowInputQuery('Double Commander', rsMsgSelLocNextVol, ArcName) then
+      if not ShowInputQuery('JCommander', rsMsgSelLocNextVol, ArcName) then
         Result := 0; // Abort operation
     end;
   PK_VOL_NOTIFY:
