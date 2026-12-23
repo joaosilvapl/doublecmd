@@ -1142,7 +1142,7 @@ procedure TfrmMain.FormCreate(Sender: TObject);
     end;
 
     Result := Format('%s%s %s%s',
-        ['Double Commander',
+        ['JCommander',
         AServerName,
         Copy2Space(dcVersion),
         ARevision]
