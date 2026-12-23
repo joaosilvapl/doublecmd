@@ -144,6 +144,8 @@ inherited frmExtractDlg: TfrmExtractDlg
         AllowGrayed = True
         BorderSpacing.Top = 2
         Caption = 'Unpack each archive to a &separate subdir (name of the archive)'
+        Checked = True
+        State = cbChecked
         TabOrder = 0
       end
       object cbExtractPath: TCheckBox
